@@ -9,9 +9,9 @@
       git = {
         autoFetch = false;
         overrideGpg = false;
-        pagers = [
+        diffRenderers = [
           {
-            pager = "${pkgs.delta}/bin/delta --dark --paging=never --hyperlinks-file-link-format=\"lazygit-edit://{path}:{line}\"";
+            command = "${pkgs.delta}/bin/delta --dark --paging=never --hyperlinks-file-link-format=\"lazygit-edit://{path}:{line}\"";
             colorArg = "always";
           }
         ];
