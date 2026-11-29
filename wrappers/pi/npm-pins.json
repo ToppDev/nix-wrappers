@@ -160,9 +160,9 @@
     "name": "pi-context-view",
     "package": "pi-context-view",
     "description": "What fills the context window, including extension injections",
-    "version": "0.8.3",
-    "url": "https://registry.npmjs.org/pi-context-view/-/pi-context-view-0.8.3.tgz",
-    "hash": "sha512-gkeblBXXwz0uxhCSWa4RrMU64E3TYHr8vSyM10wcIkOAKaL8zoO6ob4bE9s+KjFfNVZ7WcPClSDnOOo2BjyhUw=="
+    "version": "0.9.0",
+    "url": "https://registry.npmjs.org/pi-context-view/-/pi-context-view-0.9.0.tgz",
+    "hash": "sha512-a6Q9H3xuo1vQ3vXtisecm0vfWW4dJMze/aM6GV0029O2NVPDKUoLtaP+PCdfCTeACaPArAie1OYGOeMt0V6XjQ=="
   },
   {
     "name": "pi-notify",
