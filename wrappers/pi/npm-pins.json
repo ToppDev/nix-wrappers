@@ -143,9 +143,9 @@
     "name": "cc-safety-net",
     "package": "cc-safety-net",
     "description": "Blocks destructive commands and secret file access",
-    "version": "2.7.4",
-    "url": "https://registry.npmjs.org/cc-safety-net/-/cc-safety-net-2.7.4.tgz",
-    "hash": "sha512-KgHO8KpdbkEYXBwLXzW3TMTYaYFysIH11J4OrmgzNPNYV3b1mHf5wdt4oaEPhTgDja7cGFcWqjp1zaxXvdeN/Q=="
+    "version": "2.9.0",
+    "url": "https://registry.npmjs.org/cc-safety-net/-/cc-safety-net-2.9.0.tgz",
+    "hash": "sha512-c5s2p8L7I1oOCWPobgEJ685yFA0MqSwtto2AALwRCGK7bFX8Wfz1cVn5P2JXF6EbZrRo0ktAVFadIfKB9JdUdw=="
   },
   {
     "name": "pi-usage",
