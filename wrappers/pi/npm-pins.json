@@ -3,10 +3,10 @@
     "name": "pi-plan-mode",
     "package": "@narumitw/pi-plan-mode",
     "description": "Codex-like read-only /plan mode",
-    "version": "0.60.0",
-    "url": "https://registry.npmjs.org/@narumitw/pi-plan-mode/-/pi-plan-mode-0.60.0.tgz",
-    "hash": "sha512-ea+KiLQo4P3tn5Orp/l8sdsvSXjq+Ws3032hakwh9bse0TkONjDpAXPrgww2ppL9XE1jE1kson6jr0jHxpD1kQ==",
-    "npmDepsHash": "sha256-CDgp8CzohY+rEB/lMQHE5uhMIR1ylVOKH3sAH20u1Ak="
+    "version": "0.63.3",
+    "url": "https://registry.npmjs.org/@narumitw/pi-plan-mode/-/pi-plan-mode-0.63.3.tgz",
+    "hash": "sha512-r8gksY/Nihk+x1vwFOkOdrlS6zcYrxFXuaT9oFm+4BnE64Tn9IKhChvWRfh7XOEACyH3vtp8As0g6cO7zHynGA==",
+    "npmDepsHash": "sha256-/nv/jZgWdBdYLbrguJvxlGbmtKOvKO0c1RumOsLUDeU="
   },
   {
     "name": "pi-powerline-footer",
