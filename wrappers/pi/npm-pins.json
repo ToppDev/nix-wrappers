@@ -201,10 +201,10 @@
     "name": "pi-herdr-tools",
     "package": "@henryqw/pi-herdr-tools",
     "description": "Clone, hand off, name and finish pi conversations in herdr panes",
-    "version": "6.0.0",
-    "url": "https://registry.npmjs.org/@henryqw/pi-herdr-tools/-/pi-herdr-tools-6.0.0.tgz",
-    "hash": "sha512-R12uvKO7Rdgyx3ZUSXdIGxOtvncPY5ksCWHC+269rX/swCaVTXdFiJDUmZLCACjmgm9kZZX8tiELiW+cyyadMA==",
-    "npmDepsHash": "sha256-KQq8EOr0/beogMLYRVfaA8HIVCIBj+uMG/PowsGs1vY="
+    "version": "6.3.0",
+    "url": "https://registry.npmjs.org/@henryqw/pi-herdr-tools/-/pi-herdr-tools-6.3.0.tgz",
+    "hash": "sha512-JQYi487NBStKmyiMTsSslm3/mietRR9ZgQVv3M+prqDMbJ4wgg7aDX1Ve12kjlcBZPElF1R/fOHEeVxW/NuI4w==",
+    "npmDepsHash": "sha256-O89UtRehm6gVbQbUQmliBMB1NEylyK3gMQTeczrKATw="
   },
   {
     "name": "pi-vcc",
