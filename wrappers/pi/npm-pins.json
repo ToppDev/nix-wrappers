@@ -184,10 +184,10 @@
     "name": "pi-intercom",
     "package": "pi-intercom",
     "description": "1:1 messages between pi sessions on the same machine, and a supervisor line for pi-subagents children",
-    "version": "0.18.1",
-    "url": "https://registry.npmjs.org/pi-intercom/-/pi-intercom-0.18.1.tgz",
-    "hash": "sha512-hY3y+vF6CrkpV0N/55pEsl3DSVjGerlTCQDY2mt37o0jQj8SLW+GmQoKyAEgCyfcxrqJb+Tx4hp4eXqM2hLYgg==",
-    "npmDepsHash": "sha256-Z5+F+Zlw6Nw399ie5dKQTQlOqf9ExNLv7CfOxBNGAvs="
+    "version": "0.19.0",
+    "url": "https://registry.npmjs.org/pi-intercom/-/pi-intercom-0.19.0.tgz",
+    "hash": "sha512-JFvJl8ZhYovzcucOAUeXqXhraFS8bQZQykMwDKzO+h+U3PqxGEBVusox3FM1swMK26NtwfU9MAy3pNcJC+wefg==",
+    "npmDepsHash": "sha256-8wECcF+JJyutMnDbKs4bfCYEdc4jflK1anQ61GfiDFc="
   },
   {
     "name": "pi-goal-x",
