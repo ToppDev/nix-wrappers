@@ -151,10 +151,10 @@
     "name": "pi-usage",
     "package": "@narumitw/pi-usage",
     "description": "Provider usage, limits and reset times",
-    "version": "0.69.2",
-    "url": "https://registry.npmjs.org/@narumitw/pi-usage/-/pi-usage-0.69.2.tgz",
-    "hash": "sha512-009L3JkiTMDSSneImSilFO3ouzzggms5lJM1BeOICkoRa2otCzkGQvkIHNXaB5gZmMl5rA44kusk9d/LFOD+3g==",
-    "npmDepsHash": "sha256-zbkfQ/NxyoU+1KTAiYEafP4V6/GWOFiARqZfZ0mWaCQ="
+    "version": "0.71.0",
+    "url": "https://registry.npmjs.org/@narumitw/pi-usage/-/pi-usage-0.71.0.tgz",
+    "hash": "sha512-MayjWyUMn2cbscMkabq4J2Rt+PGUtykUUaRJJZJ7YFreaF+28SgxVHQvdHzMBBlJVm6z7/bjw0xgr1aAd4+a2g==",
+    "npmDepsHash": "sha256-vw16v/jUYWv3uNjAZjMZeC+o5CFFALgQbgzLlHMXTQ4="
   },
   {
     "name": "pi-context-view",
