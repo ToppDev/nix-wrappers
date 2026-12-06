@@ -126,10 +126,10 @@
     "name": "pi-claude-bridge",
     "package": "pi-claude-bridge",
     "description": "Claude Code via the Agent SDK as a model provider",
-    "version": "0.11.0",
-    "url": "https://registry.npmjs.org/pi-claude-bridge/-/pi-claude-bridge-0.11.0.tgz",
-    "hash": "sha512-ojLuXl++12T2QcQ5PjRzzdpS9R4cq1fp+PsRDMXmB3fukxTIE7rQXpmwSajV7EGxiZmPHOuGPaa+79DQO9Q01w==",
-    "npmDepsHash": "sha256-qksmudilNxEYJi3rCLNN3o1JLKWSx7Uk0r8wPAsZaSs="
+    "version": "0.13.2",
+    "url": "https://registry.npmjs.org/pi-claude-bridge/-/pi-claude-bridge-0.13.2.tgz",
+    "hash": "sha512-I5NJLDxUu/KTjLngeAxhvG+hKYXHh0gtoEzO5xhxqRc/MuP5BxRpnz52Q3RTZxtRcYiWN89VBj2a0+gc+huRHw==",
+    "npmDepsHash": "sha256-Jfjv1emICmAURcegM0GsllRgi2+/hPPOo5xu3Zn3vl8="
   },
   {
     "name": "pi-raw-paste",
