@@ -65,9 +65,9 @@
     "name": "pi-btw",
     "package": "pi-btw",
     "description": "/btw side conversation while the main agent keeps working",
-    "version": "0.8.1",
-    "url": "https://registry.npmjs.org/pi-btw/-/pi-btw-0.8.1.tgz",
-    "hash": "sha512-Aol1JFiillvkAjtv4elc9sVg8Cb8XqIvEsPUMm4AD4csLELHrqvcRqCEJxAH4oLFYjxJ3uHO+sPYz1BD1B6o9A=="
+    "version": "0.9.0",
+    "url": "https://registry.npmjs.org/pi-btw/-/pi-btw-0.9.0.tgz",
+    "hash": "sha512-orBJPDQii9F5pkY+mYmSW/JIzK9XCV0quUGOyJNkjNgf4mpO1/VmUu1dX2s/Wuj3Lt8T8Lz4AnYwxicliWDjdA=="
   },
   {
     "name": "pi-web-access",
