@@ -1,15 +1,15 @@
 {
   "name": "@narumitw/pi-usage",
-  "version": "0.69.2",
+  "version": "0.71.2",
   "lockfileVersion": 3,
   "requires": true,
   "packages": {
     "": {
       "name": "@narumitw/pi-usage",
-      "version": "0.69.2",
+      "version": "0.71.2",
       "license": "MIT",
       "dependencies": {
-        "@narumitw/pi-tui-kit": "^0.69.0"
+        "@narumitw/pi-tui-kit": "^0.77.0"
       },
       "peerDependencies": {
         "@earendil-works/pi-ai": "*",
@@ -18,12 +18,12 @@
       }
     },
     "node_modules/@narumitw/pi-tui-kit": {
-      "version": "0.69.1",
-      "resolved": "https://registry.npmjs.org/@narumitw/pi-tui-kit/-/pi-tui-kit-0.69.1.tgz",
-      "integrity": "sha512-/dUHk99dB26rqUjeln5XZMXcwFkYmeQyQd16+8KUaHDQ/tVJHZKO/H+FEYfy05j+HaujP8OafQlgYDgGaOusdw==",
+      "version": "0.77.0",
+      "resolved": "https://registry.npmjs.org/@narumitw/pi-tui-kit/-/pi-tui-kit-0.77.0.tgz",
+      "integrity": "sha512-mcA+416SLI8IWCxEJVHrzKpZsvrjAP0Bkb8U5vaVNADvqE7GiIh8tMzfIoil916l4fsHxJqRmeKsNtmc90iMdQ==",
       "license": "MIT",
       "dependencies": {
-        "diff": "9.0.0",
+        "diff": "^9.0.0",
         "grok-mermaid": "0.2.3",
         "highlight.js": "11.12.0"
       },
