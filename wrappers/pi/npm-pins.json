@@ -193,9 +193,9 @@
     "name": "pi-goal-x",
     "package": "pi-goal-x",
     "description": "/goal planning with persistent progress and an independent completion auditor",
-    "version": "0.34.1",
-    "url": "https://registry.npmjs.org/pi-goal-x/-/pi-goal-x-0.34.1.tgz",
-    "hash": "sha512-uWtllp3/WjNBbb6YqPduiEsr2K6FGewTty4C94j7yjpvOcKKI4tuJobee2dF5TY8gXvQsLGyKR38sd1WA3TkJQ=="
+    "version": "0.36.2",
+    "url": "https://registry.npmjs.org/pi-goal-x/-/pi-goal-x-0.36.2.tgz",
+    "hash": "sha512-a2XfdsvnAWWS8RK6211AfW43IQ6dVsdPRKF6asWw7/82k15H9AH+PrYjt6mOjapd+G2SVyXHRqZbWApZvSvRkQ=="
   },
   {
     "name": "pi-herdr-tools",
