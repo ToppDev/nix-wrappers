@@ -73,10 +73,10 @@
     "name": "pi-web-access",
     "package": "pi-web-access",
     "description": "Web search, fetching and content extraction",
-    "version": "0.47.0",
-    "url": "https://registry.npmjs.org/pi-web-access/-/pi-web-access-0.47.0.tgz",
-    "hash": "sha512-Z176wTJjHw9Y+NpZ3WxOmKnh/7Sy3mu4QR05nBS/v6GRd5Cp7g5GnLIzI9LOT1IdR1105qXFS+L3LBUfkOMy8g==",
-    "npmDepsHash": "sha256-bR8du8Jfpbaz7QNmwyzRt5SGNxZSndTbQMfYMkar8HE="
+    "version": "0.49.0",
+    "url": "https://registry.npmjs.org/pi-web-access/-/pi-web-access-0.49.0.tgz",
+    "hash": "sha512-MiE3NO5Rx/b9waOtHjKyutQH39aPVHnS6i5aR1qx38mKu4XiTGrGO3Ohq24eGMntwFCY2/qNsgsJtc5wNG/5Gw==",
+    "npmDepsHash": "sha256-gUVrHl5AusEqU9sdlKRVgNmjrsltnu3lnQTFjq1VLzY="
   },
   {
     "name": "pi-interactive-shell",
