@@ -56,10 +56,10 @@
     "name": "rpiv-ask-user-question",
     "package": "@juicesharp/rpiv-ask-user-question",
     "description": "Structured multiple-choice questions to the user instead of guessing",
-    "version": "2.15.0",
-    "url": "https://registry.npmjs.org/@juicesharp/rpiv-ask-user-question/-/rpiv-ask-user-question-2.15.0.tgz",
-    "hash": "sha512-Gm6de5IZF52BaSeh9dnDqJBn821Z5XfJkCmhkCmqTzvNv3SCpSv1mA4Gj5VBcfrSe+xTtWSVQzJwIqJFQHH3Lg==",
-    "npmDepsHash": "sha256-5PBMn+Y8ZK/7DJ+mfHS13J8xu+kpZXSzsCLaXvoeAPQ="
+    "version": "2.16.0",
+    "url": "https://registry.npmjs.org/@juicesharp/rpiv-ask-user-question/-/rpiv-ask-user-question-2.16.0.tgz",
+    "hash": "sha512-xUXndMiLYYIIvQX9DWL357796Ub7Ji/3d1NTNtZ/kH1tUvGingJvWoBSxS2FaUgAOLPU0QK/zG4tvuBEQ3lQ8w==",
+    "npmDepsHash": "sha256-aRDlqkcKZAGpT83+DP2bRJeN/m01LnOnrCA5167F41o="
   },
   {
     "name": "pi-btw",
