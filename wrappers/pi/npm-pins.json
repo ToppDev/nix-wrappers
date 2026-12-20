@@ -20,10 +20,10 @@
     "name": "pi-claude-code-ui",
     "package": "pi-claude-code-ui",
     "description": "Claude Code style tool output: one-line tool groups, highlighted diffs, activity spinner",
-    "version": "1.0.109",
-    "url": "https://registry.npmjs.org/pi-claude-code-ui/-/pi-claude-code-ui-1.0.109.tgz",
-    "hash": "sha512-tKdnVd2gp9lzslzCshB4BBDxTJL88I6emv5oMDaVUzYhUpamv4PD3NDDkCxSSSKKwEHjscs8e4KgIEaljfCuOg==",
-    "npmDepsHash": "sha256-0KZYzEa28w55o5V4lVNkd2V1sZ+XUkkpO1i64NPbdXU="
+    "version": "1.0.117",
+    "url": "https://registry.npmjs.org/pi-claude-code-ui/-/pi-claude-code-ui-1.0.117.tgz",
+    "hash": "sha512-AJWlhGeY4gjFE9J9Dhi98XKh8/ChW455nQOrMGQ5tWZqEMIxWrO4t9fxkVadS0lJ+F9gfZnzK1Hc9XRKap00RA==",
+    "npmDepsHash": "sha256-JsqqYnzIr+3trJaGuYY5bOAkVWsGgD/4R/bmCTiwBu4="
   },
   {
     "name": "pi-subagents",
