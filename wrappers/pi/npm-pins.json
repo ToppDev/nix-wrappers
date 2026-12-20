@@ -176,9 +176,9 @@
     "name": "pi-session-manager",
     "package": "@vanillagreen/pi-session-manager",
     "description": "Overlay to browse, search, resume, rename and delete sessions",
-    "version": "2.0.4",
-    "url": "https://registry.npmjs.org/@vanillagreen/pi-session-manager/-/pi-session-manager-2.0.4.tgz",
-    "hash": "sha512-sz3GKugmrgg1/Qshq3UIwzMtjXZIUHf/LIFOjAF1qQeGtIiDJDPWzSqahcbgAkvwczLJgZT9h2cfU6it7Tl4Fw=="
+    "version": "2.0.5",
+    "url": "https://registry.npmjs.org/@vanillagreen/pi-session-manager/-/pi-session-manager-2.0.5.tgz",
+    "hash": "sha512-RSqXrcN/A2ohIZEpOw4g6LFKFST4FCni3cPnc9nQDfABJQK9uWr9ObF26mtpZn3XwYeKov3quELeCYucu8ckaQ=="
   },
   {
     "name": "pi-intercom",
