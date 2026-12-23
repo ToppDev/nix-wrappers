@@ -155,6 +155,8 @@
         bindkey "^[[F"  end-of-line                   # End
         bindkey "^[[1~" beginning-of-line             # Home (Alternative)
         bindkey "^[[4~" end-of-line                   # End (Alternative)
+        bindkey "^[OH"  beginning-of-line             # Home (application cursor mode)
+        bindkey "^[OF"  end-of-line                   # End (application cursor mode)
 
         # Shell Integrations
         eval "$(${lib.getExe pkgs.fzf} --zsh)"

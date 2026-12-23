@@ -106,9 +106,6 @@
         bind k run-shell '${lib.getExe popuptmux}'
         bind g if-shell "$is_helix" 'send-keys C-g' 'run-shell ${lib.getExe popupgit}'
 
-        bind-key -n Home send Escape "OH"
-        bind-key -n End send Escape "OF"
-
         # Remove 'all' keybindings
         # unbind-key -a
 
