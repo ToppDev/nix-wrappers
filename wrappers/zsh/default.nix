@@ -33,6 +33,7 @@
     };
   in {
     imports = [wlib.wrapperModules.zsh];
+    runtimePkgs = [selfpkgs.atuin]; # its shell hooks call a bare `atuin`
     zshAliases = {
       ":q" = "exit";
       ":qa" = "exit";
@@ -162,6 +163,8 @@
         eval "$(${lib.getExe pkgs.fzf} --zsh)"
         eval "$(${lib.getExe pkgs.zoxide} init --cmd cd zsh)"
         eval "$(${lib.getExe pkgs.direnv} hook zsh)"
+        # After fzf and the arrow keys above: atuin takes over Ctrl-R and Up
+        eval "$(atuin init zsh --disable-ai)" # resolved off PATH like its own hooks, so they all reach the wrapped one
         # Auto-activate a project's devenv on cd. Resolved off PATH, not pinned:
         # this wrapper also runs standalone, where devenv is not bundled.
         if (( $+commands[devenv] )); then
