@@ -55,6 +55,11 @@
         type = lib.types.package;
         default = pkgs.hyprland;
       };
+      terminal = lib.mkOption {
+        type = lib.types.str;
+        default = lib.getExe selfpkgs.wezterm;
+        description = "Command the terminal keybinds launch. Hyprland keeps it for the whole session, so a path that follows rebuilds lets new windows pick them up.";
+      };
     };
 
     config = {
@@ -67,7 +72,7 @@
       luaConfig = lib.mkMerge [
         # lua
         ''
-          local terminal = "${lib.getExe selfpkgs.wezterm}"
+          local terminal = "${config.terminal}"
           local browser = "${lib.getExe selfpkgs.brave}"
 
           package.path = package.path .. ";" .. os.getenv("HOME") .. "/.config/hypr/?.lua"
