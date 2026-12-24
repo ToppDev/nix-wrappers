@@ -34,7 +34,7 @@
         '';
       };
     in {
-      format = "";
+      format = "";
       on-click = "${pkgs.libvirt}/bin/virsh --connect qemu:///system start \"${windowsVmDomain}\"; ${pkgs.systemd}/bin/systemd-run --user --unit=virt-manager-gui ${pkgs.virt-manager}/bin/virt-manager --connect qemu:///system --show-domain-console \"${windowsVmDomain}\"";
       exec = "${check-vm}/bin/check-vm";
       return-type = "json";
