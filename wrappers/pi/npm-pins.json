@@ -91,10 +91,10 @@
     "name": "pi-hermes-memory",
     "package": "pi-hermes-memory",
     "description": "Persistent memory and session search in local SQLite",
-    "version": "0.10.0",
-    "url": "https://registry.npmjs.org/pi-hermes-memory/-/pi-hermes-memory-0.10.0.tgz",
-    "hash": "sha512-H0q2jTsyBcp0Q85eZFABke2gFId646pHkkgp2YqSMCumyTWxndsTtmdX1e97OW5nh+mu/SMRYLnxNlO9zLfutw==",
-    "npmDepsHash": "sha256-nKH5ptPLp9/E8Xdsb4bSgErBQAppavyWTJk53NCClEk="
+    "version": "0.14.2",
+    "url": "https://registry.npmjs.org/pi-hermes-memory/-/pi-hermes-memory-0.14.2.tgz",
+    "hash": "sha512-314LZAgEWObDhuLoN7GFCezuYY+kmwUhX69UwTpq7k5cQoGVLYXIFDP8PAomjhA0A/DVhgtP7mEjqtxeLnb5IQ==",
+    "npmDepsHash": "sha256-a1gBRBLpPHAqyt7apUAzpnr5rOgrRbmbWILBkN8ZV4g="
   },
   {
     "name": "pi-lens",
