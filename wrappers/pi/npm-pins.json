@@ -109,10 +109,10 @@
     "name": "pi-add-dir",
     "package": "@henryqw/pi-add-dir",
     "description": "/add-dir for context, skills and file search outside the cwd",
-    "version": "3.4.0",
-    "url": "https://registry.npmjs.org/@henryqw/pi-add-dir/-/pi-add-dir-3.4.0.tgz",
-    "hash": "sha512-MBb/AJLyLJyRCBTFW6WdotnRsz9qXuqmkV0SKWzhKakIRV8Rq6VxL5NhgIv7RCImuNYG5RhWTjKotLQsUEVFDg==",
-    "npmDepsHash": "sha256-6oX5pCWGfoeJn9BsZWrRfx/PhuBeqW61mrYNm0KE2yI="
+    "version": "3.5.0",
+    "url": "https://registry.npmjs.org/@henryqw/pi-add-dir/-/pi-add-dir-3.5.0.tgz",
+    "hash": "sha512-ddm0eFSzdnH7wdc3/m2eZKGy7dpXlVQK2G7NKzrFP1lY5VAkEwlxm2wbSMU4wLJTU6B3p28VeucJDJ+ZAJaopA==",
+    "npmDepsHash": "sha256-e3GZqVGp7JzGShQULdsRjcLoqy5V84O5rKWPRoirNb0="
   },
   {
     "name": "pi-simplify",
