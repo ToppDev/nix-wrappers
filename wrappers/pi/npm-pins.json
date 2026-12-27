@@ -29,10 +29,10 @@
     "name": "pi-subagents",
     "package": "pi-subagents",
     "description": "Delegation to child agents and scripted multi-agent workflows",
-    "version": "0.87.0",
-    "url": "https://registry.npmjs.org/pi-subagents/-/pi-subagents-0.87.0.tgz",
-    "hash": "sha512-+XjSB0xEUqrvodRh3bSQGj5/DqCfI/bLlYb0PYfBPFR757S/oOGTWA6uAAOsg3SqAu2ZYyH04Up2Zbi6q4OPMA==",
-    "npmDepsHash": "sha256-6tFqGoccoHtxHIpLntRVYOKGYfpcbIOv8QNZLwBac3c="
+    "version": "0.91.0",
+    "url": "https://registry.npmjs.org/pi-subagents/-/pi-subagents-0.91.0.tgz",
+    "hash": "sha512-dLDCSAYWqO9kRz92hA1JFnj7cBA32PDg0Q9TrHSkrx7h/qT3aceG0bNQIMWm6oBSd8Ao7x/Oz1VKyBOzraw9wg==",
+    "npmDepsHash": "sha256-0kWxmrUjM5cIjNnXyR3GVfsVmUrWrUoZIMU9KngJY1w="
   },
   {
     "name": "pi-prompt-template-model",
