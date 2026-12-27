@@ -100,10 +100,10 @@
     "name": "pi-lens",
     "package": "pi-lens",
     "description": "Live LSP, linter, formatter and type-check feedback",
-    "version": "4.4.10",
-    "url": "https://registry.npmjs.org/pi-lens/-/pi-lens-4.4.10.tgz",
-    "hash": "sha512-H5vW3we1gf19c6k4e8yB1/2y3MCykgOg4UT/RH0xQ7f6/bbrQhhQ1VwHgEwexNErn+VZZZcCngIt4o3YGm6wvw==",
-    "npmDepsHash": "sha256-5nTZOD3bqn5uQx/gJ51/svUEg/Y6bxcjaFTecjeSlvM="
+    "version": "4.9.0",
+    "url": "https://registry.npmjs.org/pi-lens/-/pi-lens-4.9.0.tgz",
+    "hash": "sha512-hYZh6O+BaIRjA3vrL1Kw12lSbGcRe/VwmhroUDv+asy+RP6Mi/1+IwEh+SBD6mQEW9gqBnszKe573gyzlIbpJg==",
+    "npmDepsHash": "sha256-8HJZoSNv8eW4oTP/D5xNXO/m8zgFlADblDS04IGyLHk="
   },
   {
     "name": "pi-add-dir",
