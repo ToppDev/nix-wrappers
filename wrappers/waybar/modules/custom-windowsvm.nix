@@ -20,13 +20,11 @@
       inherit (config) windowsVmDomain;
       check-vm = pkgs.writeShellApplication {
         name = "check-vm";
-        # sudo from the PATH, not /run/wrappers/bin/sudo: that path exists only
-        # on NixOS, so the hardcoded form silently failed anywhere else.
-        runtimeInputs = [pkgs.libvirt pkgs.gnugrep];
+        runtimeInputs = [pkgs.libvirt];
         text = ''
-          # Scoped to this domain. Grepping `virsh list --all` for "running"
-          # reported any VM at all, so an unrelated guest lit this up.
-          if sudo virsh list --all | grep -E "\<${windowsVmDomain}\>" | grep -q "running"; then
+          # No sudo: a systemd user service may not have it in PATH. Needs access to
+          # the system libvirt socket, like on-click below (the libvirtd group).
+          if [ "$(LC_ALL=C virsh --connect qemu:///system domstate "${windowsVmDomain}" 2>/dev/null)" = "running" ]; then
             printf '{"tooltip": "%s running", "class": "running"}' "${windowsVmDomain}"
           else
             printf '{"tooltip": "Start %s", "class": ""}' "${windowsVmDomain}"
