@@ -6,27 +6,10 @@
     config,
     ...
   }: let
-    # Waybar 0.15.0 has no clickable workspaces for lua hyprland
-    # https://github.com/Alexays/Waybar/pull/5013
-    waybar =
-      (pkgs.waybar.override {
-        cavaSupport = false;
-      }).overrideAttrs (old: {
-        version = "0.15.0-git-09e69e0";
-        src = pkgs.fetchFromGitHub {
-          owner = "Alexays";
-          repo = "Waybar";
-          rev = "09e69e0f48214a1128d62417612bc47e8dc9e36a"; # full sha1: the 39-char form only resolved because GitHub accepts abbreviated archive refs
-          hash = "sha256-grYWj1RHrkhM0NCIymTsZyObuQsCVf1kuzLaThwMxvc=";
-        };
-
-        mesonFlags =
-          (old.mesonFlags or [])
-          ++ [
-            "-Dwwan=disabled"
-          ];
-        doInstallCheck = false; # searches for version 0.15.0 exactly
-      });
+    waybar = pkgs.waybar.override {
+      cavaSupport = false;
+      wwanSupport = false;
+    };
 
     # 1. Runtime launcher: the store copies of the CSS and the config both
     #    contain placeholders that can only be resolved once a user session

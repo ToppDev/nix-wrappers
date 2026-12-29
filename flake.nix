@@ -1,7 +1,7 @@
 {
   description = "ToppDev's Nix wrappers";
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     # For the few packages that need to track upstream faster than a release
     # (devenv). Downstream flakes can `follows` their own unstable pin.
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
