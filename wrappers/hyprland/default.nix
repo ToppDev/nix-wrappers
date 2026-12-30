@@ -41,6 +41,7 @@
     customHyprland = pkgs.runCommand "hyprland" {} ''
       mkdir -p $out/bin $out/share
       ln -s ${dynamicHyprlandScript}/bin/hyprland $out/bin/hyprland
+      ln -s hyprland $out/bin/Hyprland # what start-hyprland, the session's entry point, looks up on PATH
       cp -rs ${config.hyprlandPackage}/share/* $out/share/
     '';
   in {
