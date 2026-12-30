@@ -104,6 +104,20 @@ hl.window_rule({ match = { title = "^Save File$" }, float = true, center = true,
 hl.window_rule({ match = { title = ".*wants to save$" }, float = true, center = true, size = "50% 50%" })
 hl.window_rule({ match = { title = "^flameshot$" }, move = "0 0", pin = true, fullscreen_state = "2 2", float = true })
 
--- Workspace Rules
-hl.workspace_rule({ workspace = "special:calculator", on_created_empty = "[float; size 50% 40%] wezterm --config font_size=16 --config \"window_close_confirmation='NeverPrompt'\" start --cwd /tmp -- octave --no-gui --silent --persist --eval \"fprintf('GNU Octave - version '); disp(version); disp(' ');\"" })
-hl.workspace_rule({ workspace = "special:terminal", on_created_empty = "[float; size 70% 60%] wezterm --config font_size=14" })
+-- Scratchpads: started when their special workspace opens with nothing on it
+local scratchpads = {
+  ["special:calculator"] = {
+    size = "50% 40%",
+    cmd = "wezterm --config font_size=16 --config \"window_close_confirmation='NeverPrompt'\" start --cwd /tmp -- octave --no-gui --silent --persist --eval \"fprintf('GNU Octave - version '); disp(version); disp(' ');\""
+  },
+  ["special:terminal"] = {
+    size = "70% 60%",
+    cmd = "wezterm --config font_size=14"
+  }
+}
+hl.on("workspace.created", function(ws)
+  local pad = scratchpads[ws.addressable_name]
+  if pad and ws.is_empty then
+    hl.exec_cmd(pad.cmd, { workspace = ws.addressable_name, float = true, size = pad.size })
+  end
+end)
