@@ -120,6 +120,9 @@
       # };
     };
 
+    # Yazi fills in %s (all selected files) and %s1 (the first one) itself, already
+    # shell-quoted, so never quote them again. It no longer passes $1 / $@, so
+    # commands that need those set them first with `set -- %s;`.
     settings = {
       yazi = {
         mgr = {
@@ -134,7 +137,7 @@
         opener = {
           edit = [
             {
-              run = ''[ -n "$TMUX" ] && [ -d "$1" ] && ya emit enter && direnv exec "$1" ''${EDITOR} "$@" && ya emit leave || direnv exec . ''${EDITOR} "$@"'';
+              run = ''set -- %s; [ -n "$TMUX" ] && [ -d "$1" ] && ya emit enter && direnv exec "$1" ''${EDITOR} "$@" && ya emit leave || direnv exec . ''${EDITOR} "$@"'';
               desc = "Edit";
               block = true;
               for = "unix";
@@ -142,7 +145,7 @@
           ];
           play = [
             {
-              run = ''${pkgs.vlc}/bin/vlc "$@"'';
+              run = ''${pkgs.vlc}/bin/vlc %s'';
               desc = "VLC";
               orphan = true;
               for = "unix";
@@ -150,28 +153,28 @@
           ];
           open = [
             {
-              run = ''xdg-open "$@"'';
+              run = ''xdg-open %s1'';
               desc = "Open";
               orphan = true;
             }
           ];
           extract = [
             {
-              run = ''ouch d -y "$@"'';
+              run = ''ouch d -y %s'';
               desc = "Extract here";
               for = "unix";
             }
           ];
           image = [
             {
-              run = ''${pkgs.qimgv}/bin/qimgv "$@"'';
+              run = ''${pkgs.qimgv}/bin/qimgv %s'';
               desc = "Image Viewer";
               for = "unix";
             }
           ];
           csv = [
             {
-              run = ''tmux popup -T"csvlens" -h90% -w90% -E "tmux kill-session -t \"csvlens\"; tmux new -s \"csvlens\" '${pkgs.csvlens}/bin/csvlens \"$1\"'"'';
+              run = ''set -- %s; tmux popup -T"csvlens" -h90% -w90% -E "tmux kill-session -t \"csvlens\"; tmux new -s \"csvlens\" '${pkgs.csvlens}/bin/csvlens \"$1\"'"'';
               orphan = true;
               desc = "Csvlens";
               for = "unix";
@@ -266,17 +269,17 @@
         mgr.prepend_keymap = [
           {
             on = ["<C-n>"];
-            run = ''shell -- [ -z "$2" ] && ${pkgs.dragon-drop}/bin/dragon-drop -x -i -T "$1" || ${pkgs.dragon-drop}/bin/dragon-drop -x -i -A -T "$@"'';
+            run = ''shell -- set -- %s; [ -z "$2" ] && ${pkgs.dragon-drop}/bin/dragon-drop -x -i -T "$1" || ${pkgs.dragon-drop}/bin/dragon-drop -x -i -A -T "$@"'';
             desc = "Drag and drop source";
           }
           {
             on = ["<C-t>"];
-            run = ''shell -- ${drag-n-drop-target}/bin/drag-n-drop-target "$1"'';
+            run = ''shell -- ${drag-n-drop-target}/bin/drag-n-drop-target %s1'';
             desc = "Drag and drop target";
           }
           {
             on = ["<C-o>"];
-            run = ''shell -- [ -d "$1" ] && ya emit cd "$1" || ya emit cd "$(dirname "$1")"'';
+            run = ''shell -- set -- %s; [ -d "$1" ] && ya emit cd "$1" || ya emit cd "$(dirname "$1")"'';
             desc = "Directory";
           }
           {
@@ -301,7 +304,7 @@
           }
           {
             on = "!";
-            run = ''shell --block -- [ -d "$1" ] && cd "$1"; "$SHELL"'';
+            run = ''shell --block -- set -- %s; [ -d "$1" ] && cd "$1"; "$SHELL"'';
             desc = "Open shell here";
           }
           {
@@ -321,7 +324,7 @@
           }
           {
             on = "y";
-            run = [''shell -- echo "$@" | ${pkgs.xclip}/bin/xclip -i -selection clipboard -t text/uri-list'' "yank"];
+            run = [''shell -- echo %s | ${pkgs.xclip}/bin/xclip -i -selection clipboard -t text/uri-list'' "yank"];
           }
           {
             on = ["g" "e"];
