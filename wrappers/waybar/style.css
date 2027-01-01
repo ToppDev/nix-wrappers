@@ -6,7 +6,9 @@
 @define-color background-color @color11;
 
 * {
-  font-family: 'Fira Sans Semibold', FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+  /* Nerd Font named explicitly: Inter maps its own glyphs onto some of the same
+     private-use codepoints (disk, headset) and can win the font fallback. */
+  font-family: 'Fira Sans Semibold', 'FiraCode Nerd Font', FontAwesome, Roboto, Helvetica, Arial, sans-serif;
   border: none;
   border-radius: 20px;
 }
